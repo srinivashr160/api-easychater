@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API EasyChater</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="app-label">API EasyChater</p>
+        <h1>Chat UI</h1>
+      </div>
+      <p class="app-description">A simple chat interface ready for API integration.</p>
+    </header>
+
+    <main class="chat-panel" aria-label="Chat conversation">
+      <div id="messageList" class="message-list"></div>
+    </main>
+
+    <form id="chatForm" class="chat-form">
+      <label for="messageInput" class="sr-only">Message</label>
+      <textarea id="messageInput" rows="2" placeholder="Type your message..." autocomplete="off"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
